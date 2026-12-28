@@ -1,0 +1,505 @@
+/* 1. CSS Variables */
+:root {
+    --primary-color: #ffc107;
+    --background-color: #0b0b0b;
+    --text-color: #ffffff;
+}
+/* 2. Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* General Styling */
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+/* Navbar Styling */
+
+.navbar {
+    background-color: #111111;
+    padding: 18px 0;
+    border-bottom: 1px solid #292929;
+}
+
+/* Brand */
+
+.navbar-brand {
+    color: #ffc107;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* Navbar Links */
+
+.nav-link {
+    color: white;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #ffc107;
+}
+
+/* Resume Button */
+
+.btn-warning {
+    background-color: #ffc107;
+    border: none;
+    font-weight: bold;
+}
+/* Hero Section */
+#home {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 0;
+}
+#home h1 {
+    font-size: 50px;
+    font-weight: bold;
+    color: white;
+}
+
+#home h2 {
+    color: #ffc107;
+    font-size: 30px;
+}
+
+#home p {
+    color: #b5b5b5;
+    font-size: 18px;
+    line-height: 1.7;
+}
+#home .btn {
+    padding: 12px 28px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+#home .btn-outline-warning {
+    margin-left: 10px;
+}#home img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 15px;
+    display: block;
+    margin: auto;
+}
+body {
+    background-color: #0b0b0b;
+    color: white;
+}
+
+#home {
+    min-height: 90vh;
+    padding: 60px 0;
+}
+#home h1 {
+    font-size: 50px;
+    font-weight: bold;
+    color: white;
+}
+#home h2 {
+    color: #ffc107;
+    font-size: 30px;
+}
+#home p {
+    color: #b5b5b5;
+    font-size: 18px;
+    line-height: 1.7;
+}
+#home .btn {
+    padding: 12px 28px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 15px;
+    display: inline-block;
+}
+#home img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 15px;
+    display: block;
+    margin: auto;
+}
+@media (max-width: 575px) {
+
+    #home {
+        text-align: center;
+        padding: 40px 15px;
+    }
+
+    #home h1 {
+        font-size: 35px;
+    }
+
+    #home h2 {
+        font-size: 24px;
+    }
+
+    #home img {
+        margin-top: 35px;
+      
+        
+    }
+
+}
+#home .btn-warning:hover {
+    background-color: transparent;
+    color: #ffc107;
+    border: 1px solid #ffc107;
+}
+#home .btn {
+    transition: all 0.3s ease;
+}
+#home img {
+    transition: transform 0.5s ease;
+     opacity: 0.9;
+}
+
+#home img:hover {
+    transform: scale(1.1);
+     opacity: 1;
+}
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+/* About Section */
+
+#about {
+    background-color: #0b0b0b;
+    color: #ffffff;
+    padding: 60px 20px;
+}
+
+#about h2,
+#skills h2 {
+    text-align: center;
+    color: #ffc107;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+.about-content {
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.about-content h3 {
+    color: #ffc107;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    color: #b5b5b5;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+
+/* Skills Section */
+
+#skills {
+    background-color: #151515;
+    color: #ffffff;
+    padding: 60px 20px;
+}
+
+.skills-intro {
+    text-align: center;
+    color: #b5b5b5;
+    margin-bottom: 30px;
+}
+
+.skills-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.skill-card {
+    background-color: #0b0b0b;
+    padding: 25px;
+    text-align: center;
+    border: 1px solid rgba(255, 193, 7, 0.3);
+    border-radius: 10px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    border-color: #ffc107;
+}
+
+.skill-card h3 {
+    color: #ffc107;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    color: #b5b5b5;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 575px) {
+
+    #about,
+    #skills {
+        padding: 40px 15px;
+    }
+
+    #about h2,
+    #skills h2 {
+        font-size: 28px;
+    }
+
+    .about-content h3 {
+        font-size: 21px;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+}
+#projects {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 15px;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #0b0b0b;
+color: #ffffff;
+}
+
+#projects h2 {
+  margin-bottom: 0.5rem;
+  color: #ffc107;
+font-size: 28px;
+text-align: center;
+}
+
+#projects > p {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    text-align: center;
+    line-height: 1.6;
+    color: #b5b5b5;
+}
+
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 15px;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+ border: 1px solid rgba(255, 193, 7, 0.3);
+  border-radius: 8px;
+background-color: #151515;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: #ffc107;
+}
+
+.project-card h3 {
+  margin-top: 0;
+
+  font-size: 22px;
+  color: #ffc107;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.project-card p {
+  flex-grow: 1;
+  margin-bottom: 1.25rem;
+  color: #b5b5b5;
+  line-height: 1.6;
+  font-size: 15px;
+  
+}
+
+.project-link {
+  align-self: flex-start;
+  padding: 10px 20px;
+  background-color: #ffc107;
+  color: #0b0b0b;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+.project-link:hover {
+    background-color: #e0a800;
+    transform: translateY(-2px);
+}
+.project-card {
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  border-color: #ffc107;
+  box-shadow: 0 8px 20px rgba(255, 193, 7, 0.25);
+}
+#education{
+    background-color: #0b0b0b;
+    color: #ffffff;
+    padding: 60px 20px;
+    
+}
+#education h1{
+    text-align: center;
+}
+.education-card{
+    background: #151515;
+    padding: 25px;
+    border: 1px solid rgba(255, 193, 7, 0.3);
+    border-radius: 10px;
+    max-width: 700px;
+    margin:0 auto;
+}
+.education-card h2{
+    color: #ffc107;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+.education-card p{
+    color: #b5b5b5;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+@media (max-width: 575px) {
+   
+    #education{
+        padding: 40px 15px;
+        font-size: 28px;
+    }
+    #education-card{
+        padding: 20px;
+        font-size: 21px;
+    }
+
+}
+
+#contact{
+    background-color: #0b0b0b;
+    color: #ffffff;
+    padding: 60px 20px;
+
+}
+
+#contact h1{
+    text-align: center;
+    color: #ffc107;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+#contact form{
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #151515;
+    border: 1px solid rgba(255, 193, 7, 0.3);
+    border-radius: 10px;
+}
+#contact input,
+#contact textarea{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    background-color: #0b0b0b;
+    color: #ffffff;
+    border: 1px solid #444;
+    border-radius: 6px;
+}
+#contact label{
+    display: block;
+    margin-bottom: 8px;
+    color: #ffc107;
+    font-size: 15px;
+    font-weight: 500;
+}
+#contact button{
+    background-color: #ffc107;
+    color: #0b0b0b;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+#contact button:hover{
+    background-color: #e0a800;
+    transform: translateY(-2px);
+}
+@media (max-width: 575px) {
+    #contact{
+        padding: 40px 15px;
+    }
+    #contact h1{
+        font-size: 28px;
+
+    }
+    #contact form{
+        padding: 20px;
+    }
+    #contact button{
+        width: 100%;
+    }
+}
+/* Footer */
+#footer {
+    background-color: #151515;
+    color: #ffffff;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+#footer h3 {
+    color: #ffc107;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+#footer p {
+    color: #b5b5b5;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 575px) {
+    #footer {
+        padding: 25px 15px;
+    }
+
+    #footer h3 {
+        font-size: 20px;
+    }
+}
