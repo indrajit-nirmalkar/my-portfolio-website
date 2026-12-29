@@ -65,4 +65,4 @@ Computer Science Student | Aspiring Frontend Developer
 
 ## Live Demo
 
-Visit my portfolio: https://your-live-website-link
+Visit my portfolio: https://indrajit-nirmalkar.github.io/my-portfolio-website/
